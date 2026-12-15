@@ -22,5 +22,3 @@ if st.button("Predict Size"):
     size = label_encoder.inverse_transform(prediction)
 
     st.success(f"Recommended Size: **{size[0]}**")
-
-#scaled_data = scaler.transform(input_df)
